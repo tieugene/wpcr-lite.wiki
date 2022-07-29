@@ -1,0 +1,5 @@
+- [ ] Param $SLUG on start
+- [ ] Mk meta-url in constructor
+- [ ] Register as `<component>/<slug>`
+- [ ] `plugin_api`/`theme_api` return 'Plugin URL' or stub
+- [ ] Updater == BaseUpdater => PluginUpdater/ThemeUpdater
